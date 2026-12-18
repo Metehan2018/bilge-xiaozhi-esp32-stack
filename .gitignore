@@ -1,0 +1,16 @@
+# Large model and audio files
+*.gguf
+*.bin
+*.wav
+*.mp3
+tmp/
+
+# Backups, logs, and secrets
+*.bak
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/.config.yaml
+*api_key*
