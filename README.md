@@ -2,7 +2,7 @@
 
 A local three-server setup and configuration guide for running an ESP32-based robot powered by **Bilge LLM** (`bilge-9b-sohbet-v1.gguf`), **Whisper ASR**, and **Xiaozhi Server**.
 
-Built and configured by **İskender Ünal**, including ESP32 hardware integration, local three-server orchestration, prompt/stop-sequence tuning, emoji filtering, and deployment documentation.
+Built and configured by **İskender Ünal**, (iskenderexpress@hotmail.com) including ESP32 hardware integration, local three-server orchestration, prompt/stop-sequence tuning, emoji filtering, and deployment documentation.
 
 ## Architecture
 - **LLM (8080):** `llama-server.exe` (`llama-b13269-bin-win-cuda-12.4-x64`) + `bilge-9b-sohbet-v1.gguf`
