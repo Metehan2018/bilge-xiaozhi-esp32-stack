@@ -2,7 +2,9 @@
 
 A local three-server setup and configuration guide for running an ESP32-based robot powered by **Bilge LLM** (`bilge-9b-sohbet-v1.gguf`), **Whisper ASR**, and **Xiaozhi Server**.
 
-Built and configured by **İskender Ünal**, (iskenderexpress@hotmail.com) including ESP32 hardware integration, local three-server orchestration, prompt/stop-sequence tuning, emoji filtering, and deployment documentation.
+Powered by **Bilge** (`bilge-9b-sohbet-v1`), the Turkish National Large Language Model developed by **TÜBİTAK**, this project turns sovereign local AI into a living, voice-responsive embodied companion—proving that high-craft Turkish conversational robotics can run completely on-premise without surrendering privacy or latency to distant clouds.
+
+Built and configured by **İskender Ünal** (iskenderexpress@hotmail.com), combining hands-on ESP32 hardware integration, local three-server orchestration, prompt/stop-sequence tuning, emoji filtering, and reproducible deployment documentation—a testament to independent engineering grit turning an ambitious vision into working reality.
 
 ## Architecture
 - **LLM (8080):** `llama-server.exe` (`llama-b13269-bin-win-cuda-12.4-x64`) + `bilge-9b-sohbet-v1.gguf`
