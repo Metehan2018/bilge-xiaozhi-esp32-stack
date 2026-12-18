@@ -1,0 +1,18 @@
+# Bilge Xiaozhi ESP32 Stack
+
+A local three-server setup and configuration guide for running an ESP32-based robot powered by **Bilge LLM** (`bilge-9b-sohbet-v1.gguf`), **Whisper ASR**, and **Xiaozhi Server**.
+
+## Architecture
+- **LLM (8080):** `llama-server.exe` (`llama-b13269-bin-win-cuda-12.4-x64`) + `bilge-9b-sohbet-v1.gguf`
+- **ASR (8001):** `whisper_server.py` (local Turkish speech recognition)
+- **App / WebSocket (8000 / 8003):** `xiaozhi-server/app.py`
+
+## Repository Structure
+- `docs/01-model-and-llama.md` — Model setup, `start_bilge.bat`, and `llama-server` parameters
+- `docs/02-whisper-asr.md` — Turkish ASR configuration and `initial_prompt` notes
+- `docs/03-xiaozhi-server.md` — `agent-base-prompt.txt`, `data/.config.yaml`, stop sequences, and emoji filtering in `openai.py`
+- `docs/04-esp32-firmware.md` — Hardware notes and MCP tool overview
+- `scripts/` — `hepsini_ac.bat` and example launcher scripts
+
+## Note
+No API keys (such as `plugins.get_weather.api_key`) or `.gguf` model weights are included in this repository. Update local file paths to match your environment.
