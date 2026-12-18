@@ -11,13 +11,16 @@ Built and configured by **İskender Ünal** (iskenderexpress@hotmail.com), combi
 - **ASR (8001):** `whisper_server.py` (local Turkish speech recognition)
 - **App / WebSocket (8000 / 8003):** `xiaozhi-server/app.py`
 
-- ## Gallery & Proof
-- **METUN ROBOT (AI screen):** upload filename here, e.g. `robot-metun-ai.jpg`
-- **METUN ROBOT (eyes):** upload filename here, e.g. `robot-eyes.jpg`
-- **Bilge startup proof (`bilge-9b-sohbet-v1.gguf`):** upload filename here, e.g. `image_6fe814.jpg`
-- **Bilge LLM metrics (`8080`):** upload filename here, e.g. `50426.jpg`
-- **Whisper ASR (`8001`):** upload filename here, e.g. `50427.jpg`
-- **Xiaozhi Server (`8000` / `8003`):** upload filename here, e.g. `50428.jpg`
+## Gallery & Proof
+
+| Preview | Evidence |
+| :--- | :--- |
+| ![METUN ROBOT AI](robot1.jpg) | Custom 3D-printed ESP32-S3 chassis with OLED screen (`METUN ROBOT / AI`) |
+| ![METUN ROBOT Eyes](robot2.jpg) | Live OLED eye animation on the robot |
+| ![Bilge Startup Proof](ispat.jpg) | `llama-server` startup loading `bilge-9b-sohbet-v1.gguf` |
+| ![Bilge LLM Tokens](tokens.jpg) | Token/s and KV-cache timing logs (`graph reallocs = 0`) |
+| ![Whisper ASR 8001](1.jpg) | Local Whisper ASR (`127.0.0.1:8001`) `200 OK` logs |
+| ![Xiaozhi Server](xiaozhi_server.jpg) | Xiaozhi Server (`8000` / `8003`) handshake and MCP route |
 
 ## Repository Structure
 - `docs/01-model-and-llama.md` — Model setup, `start_bilge.bat`, and `llama-server` parameters
