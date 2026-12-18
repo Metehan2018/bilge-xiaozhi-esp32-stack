@@ -1,0 +1,19 @@
+@echo off
+REM Example launcher script for the Bilge Xiaozhi ESP32 Stack (Windows)
+REM Update paths below to match your local environment.
+
+echo Starting Bilge LLM Server (port 8080)...
+start "Bilge LLM (8080)" cmd /k "cd /d C:\bilge_v2\llama\llama-b13269-bin-win-cuda-12.4-x64 && llama-server.exe -m C:\bilge_v2\models\bilge-9b-sohbet-v1.gguf --port 8080 -ngl 99 -c 4096 --jinja --temp 0.4 --top-p 0.9 --repeat-penalty 1.05 -n 150"
+
+timeout /t 5 /nobreak >nul
+
+echo Starting Whisper ASR Server (port 8001)...
+start "Whisper ASR (8001)" cmd /k "cd /d C:\bilge_v2\whisper && python whisper_server.py"
+
+timeout /t 5 /nobreak >nul
+
+echo Starting Xiaozhi Server (ports 8000 / 8003)...
+start "Xiaozhi Server (8000/8003)" cmd /k "cd /d C:\bilge_v2\xiaozhi-server && python app.py"
+
+echo All three servers launched in separate windows.
+pause
